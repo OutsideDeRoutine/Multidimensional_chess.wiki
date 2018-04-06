@@ -13,7 +13,7 @@ El movimiento de esta ficha es en diagonal desde la posicion en la que se encuen
 ## Maestro de las dimensiones
 Este personaje no se mueve, permanece sentado en su sofá en un lateral del tablero.(ver imagen <a href="https://www.dropbox.com/s/8160zkuoksfzl1w/posicionDelRey.jpg?dl=0">aquí</a>  )
 ### Otras cosas
-Todos los personajes pueden cambiar de dimensión (subir o bajar en los tableros), este movimiento cuenta como movimiento en un turno (el caballo se mueve obligatoriamente entre dimensiones con su manera de moverse en 'L')</br>
+Todos los personajes pueden cambiar de dimensión (subir o bajar en los tableros) a excepción del caminante de 2D, este movimiento cuenta como movimiento en un turno (el caballo se mueve obligatoriamente entre dimensiones con su manera de moverse en 'L')</br>
 Cuando una pieza se coloca en la casilla en la que se encuentra otra, se mantiene la ficha que tiene una mayor salud, y se le resta la vida de la ficha contraria. En caso de que ambas fichas tengan la misma cantidad de vida, las dos son destruidas.<br/>
 Se ha intentado equilibrar los movimientos de las fichas con sus ataques, si el movimiento es muy complejo, lo equilibramos con un ataque algo más permisivo.<br/>
 Resumen de todos los movimientos <a href="https://www.dropbox.com/s/cvpfznkduh8yphb/ResumenMovimientos.jpg?dl=0">aquí</a>
