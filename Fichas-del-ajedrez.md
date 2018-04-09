@@ -5,7 +5,7 @@ Realiza un ataque en las direcciones diagonales más cercanas a este (Similar al
 Este personaje se puede mover en cualquiera de las cuatro direcciones, teniendo como tope de movimiento, el largo del nivel (al ver en dos dimensiones, este personaje puede acceder alas islas sin tener que realizar el movimiento en V).<br/>
 En resumen: su movimiento es similar al de una torre.
 ## Caballo interdimensional
-Su movimiento es en 'L' entre cada uno de los planos. Se puede ver <a href="https://www.dropbox.com/s/sg3p6vd9p2zuxst/Movimiento%20caballo.jpg?dl=0">aquí</a> la imagen con los movimientos.<br/>
+Su movimiento es en 'L' entre cada uno de los planos y en el mismo plano en el que se encuentra. Se puede ver <a href="https://www.dropbox.com/s/sg3p6vd9p2zuxst/Movimiento%20caballo.jpg?dl=0">aquí</a> la imagen con los movimientos entre planos; su movimiento normal es igual que en el ajedrez normal.<br/>
 El caballo ataca en las 8 casillas contiguas a esta. (Similar al ataque del rey)
 ## Sniper dimensional
 Hace un disparo en una de las 4 direcciones y daña a la primera ficha que pilla en su camino.<br/>
